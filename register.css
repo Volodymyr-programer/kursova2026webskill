@@ -1,0 +1,43 @@
+.reg{
+    background-color: forestgreen;
+    color: rgb(255, 255, 255);
+    display: flex;
+    border-radius: 20px;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    margin-left:35% ;
+    padding: 20px;
+    margin-top: 190px;
+}
+.reg *{
+    display: flex;
+    flex-direction: column;
+}
+body{
+    display: flex;
+    background-color: lightgrey;
+}
+.reg input{
+    width: 75%;
+    padding: auto;
+    border-radius: 5px;
+    height: 20px;
+    padding-top: 10px;
+}
+.reg a {
+    text-decoration: none;
+    background-color: chartreuse;
+    height: 30px;
+    width: 50%;
+    border-radius: 10px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 25%;
+    margin-right: 25%;
+    border: 1px solid black;
+}

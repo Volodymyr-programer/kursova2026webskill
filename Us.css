@@ -1,0 +1,41 @@
+div{
+    background-color: forestgreen;
+    width: 40%;
+    height: 100vh;
+    margin: 0 auto;
+    text-align: center;
+    border-radius: 30px;
+    color: white;
+    padding: 20px;
+    font-size: larger;
+    font-family: COMIC SANS MS;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+body{
+    background: #57C785;
+background: linear-gradient(90deg, rgba(87, 199, 133, 1) 50%, rgba(54, 168, 25, 1) 100%);
+}
+.but {
+    background-color: forestgreen;
+    width: 200px;
+    height: 70px;
+    border-radius: 5px;
+    position: relative;
+    bottom: 0%;
+    left: 1%;
+    border: 3px solid black;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.an{
+    text-decoration: none;
+    color: lightcyan;
+    text-align: center;
+    font-size: larger;
+}

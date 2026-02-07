@@ -1,0 +1,49 @@
+nav {
+    background-color: forestgreen;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    margin: 0 auto;
+    min-height: 100vh;
+    color: antiquewhite;
+    border-radius: 20px;
+    margin-top: 50px;
+    font-family: COMIC SANS MS;
+}
+
+.s1 {
+    color: aqua;
+    font-family: cursive;
+}
+
+nav > * {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+body{
+    background-color: lightgreen;
+}
+.but {
+    background-color: forestgreen;
+    width: 200px;
+    height: 70px;
+    border-radius: 5px;
+    position: relative;
+    bottom: 0%;
+    left: 1%;
+    border: 3px solid black;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.an{
+    text-decoration: none;
+    color: lightcyan;
+    text-align: center;
+    font-size: larger;
+}

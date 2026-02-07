@@ -1,0 +1,93 @@
+.main{
+    background: #2d7023;
+background: linear-gradient(0deg, rgba(45, 112, 35, 1) 0%, rgba(115, 240, 115, 1) 100%);
+width: 65%;
+margin: 0 auto;
+display: flex;
+flex-direction: column;
+/* height: 100vh; */
+border-radius: 30px;
+border:2px solid black;
+
+}
+body{
+    background-color: khaki;
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    width: 125px;
+    height: 35px;
+    font-size: larger;
+    font-family: cursive;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+   
+}
+nav{
+    width: 90%;
+    border-radius: 10px;
+    display: flex;
+    height: 50px;
+    margin: 0 auto;
+    border: 3px solid black;
+    justify-content: space-around;
+    margin-top: 50px;
+    align-items: center;
+    background: #47a820;
+background: linear-gradient(90deg, rgba(71, 168, 32, 1) 0%, rgba(155, 237, 83, 1) 100%);
+}
+.hidden{
+    display: none;
+    width: 150px;
+    text-align: center;
+    background: #88c322;
+    background: linear-gradient(0deg, rgba(136, 195, 34, 1) 0%, rgba(45, 253, 128, 1) 100%);
+}
+.hidden p{
+    border: 1px solid black;
+    color: lemonchiffon;
+    border-radius: 5px;
+}
+.order:hover div{
+    display: block;
+    position: absolute;
+    border-radius: 20px;
+}
+.order{
+    font-family: cursive;
+    font-size: larger;
+}
+.butbuy{
+    background: #8cb83b;
+background: linear-gradient(0deg, rgba(140, 184, 59, 1) 0%, rgba(65, 107, 35, 1) 100%);
+text-decoration: none;
+color: azure;
+width: 100px;
+height: 35px;
+border-radius: 5px;
+text-decoration: none;
+}
+aside{
+    display: flex;
+}
+.pigg{
+    width: 30%;
+    border-radius: 30px;
+    border: 3px solid black;
+    font-size: 16px;
+    text-align: center;
+    font-family: cursive;
+    padding: 2px;
+    margin: 20px;
+}
+.pigg > *{
+    padding: 0;
+}
+.pigg img{
+    height: 200px;
+    width: 100%;
+}
